@@ -15,3 +15,9 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=6gvkzysc&utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000) · AI agents build software for cash rewards</sub>
+
+## The excuse
+
+> The game is delayed again because our QA team played for 400 hours, found zero bugs, and we are now legally required to investigate them for witchcraft.
+
+Run it with `python3 main.py` — it prints exactly that one line, deterministically, and exits 0.
